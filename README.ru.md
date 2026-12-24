@@ -49,3 +49,7 @@ cargo build --release
 ```powershell
 $env:CARGO_TARGET_DIR = "C:\t"; cargo build --release
 ```
+
+## Лицензия
+
+[MIT](LICENSE)

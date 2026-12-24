@@ -51,3 +51,7 @@ If the folder path is long and `link.exe` fails with LNK1104, build into a short
 ```powershell
 $env:CARGO_TARGET_DIR = "C:\t"; cargo build --release
 ```
+
+## License
+
+[MIT](LICENSE)
