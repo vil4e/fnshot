@@ -4,7 +4,7 @@
 
 One-key screenshots for Windows. Rust, Win32 and Direct2D, a single exe with no installer.
 
-![Capture with annotations](preview.png)
+![Press the key, select an area, add an arrow, blur and text, copy](demo.gif)
 
 ## Running
 
@@ -18,6 +18,8 @@ in the vendor's software.
 Some keyboards never report Fn to Windows. No program can catch it there, so pick another key.
 
 ## Capturing
+
+![Selected area with annotations and the toolbar](preview.png)
 
 | Action | What it does |
 |---|---|
